@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 19:08 KST",
+ "generated_at": "2026-12-01 19:45 KST",
  "values": {
   "prices": {
    "MU": 690.46,
@@ -80,7 +80,7 @@
   },
   "kospi_prev": 5221.17,
   "kospi_change_pct": 1.21,
-  "foreign_net_buy": 9613.0,
+  "foreign_net_buy": 9600.0,
   "credit_trn": 25.88,
   "credit_trn_prev": 25.94,
   "forced_liq_eok": 137
