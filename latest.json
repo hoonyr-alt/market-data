@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-01 19:45 KST",
+ "generated_at": "2026-12-03 01:59 KST",
  "values": {
   "prices": {
-   "MU": 690.46,
-   "kospi": 5284.58,
-   "kospi200": 820.56
+   "MU": 731.58,
+   "kospi": 5348.86,
+   "kospi200": 831.29
   },
   "ndx_closes": [
-   26746.1,
    26214.17,
    26046.9,
    26726.39,
-   27065.43
+   27065.43,
+   27523.77
   ],
   "spx_closes": [
-   7683.69,
    7670.84,
    7651.54,
    7666.45,
@@ -58,50 +57,51 @@
    7201.09,
    7182.78,
    7297.49,
-   7344.73
+   7344.73,
+   7404.2
   ],
-  "vix": 21.96,
-  "vix_prev": 23.81,
-  "us10y": 4.92,
-  "dxy": 104.39,
+  "vix": 19.26,
+  "vix_prev": 21.96,
+  "us10y": 5.05,
+  "dxy": 104.72,
   "cnn_fg": {
-   "now": 29,
-   "prev": 29,
-   "week": 11
+   "now": 35,
+   "prev": 35,
+   "week": 21
   },
   "putcall": "공포",
   "cape": 39.4,
   "fwd_pe": 17.1,
   "fed": {
    "target": "3.75~4.00",
-   "effr": 3.88,
+   "effr": 3.89,
    "next_fomc": "2026-12-09",
    "implied_bp": 29
   },
-  "kospi_prev": 5221.17,
-  "kospi_change_pct": 1.21,
-  "foreign_net_buy": 9600.0,
+  "kospi_prev": 5284.58,
+  "kospi_change_pct": 1.22,
+  "foreign_net_buy": 10197.0,
   "credit_trn": 25.88,
   "credit_trn_prev": 25.94,
   "forced_liq_eok": 137
  },
  "asof": {
-  "ndx_closes": "2026-11-30",
-  "spx_closes": "2026-11-30",
-  "vix": "2026-11-30",
-  "us10y": "2026-11-30",
-  "dxy": "2026-11-30",
-  "prices.MU": "2026-11-30",
-  "cnn_fg": "2026-12-01",
-  "putcall": "2026-12-01",
+  "ndx_closes": "2026-12-01",
+  "spx_closes": "2026-12-01",
+  "vix": "2026-12-01",
+  "us10y": "2026-12-01",
+  "dxy": "2026-12-01",
+  "prices.MU": "2026-12-01",
+  "cnn_fg": "2026-12-02",
+  "putcall": "2026-12-02",
   "cape": "2026-11",
   "fwd_pe": "2026-11-20",
-  "fed": "2026-11-27",
-  "prices.kospi": "2026-12-01",
-  "kospi_prev": "2026-12-01",
-  "kospi_change_pct": "2026-12-01",
-  "foreign_net_buy": "2026-12-01",
-  "prices.kospi200": "2026-12-01",
+  "fed": "2026-12-01",
+  "prices.kospi": "2026-12-02",
+  "kospi_prev": "2026-12-02",
+  "kospi_change_pct": "2026-12-02",
+  "foreign_net_buy": "2026-12-02",
+  "prices.kospi200": "2026-12-02",
   "credit_trn": "2026-11-24",
   "forced_liq_eok": "2026-11-24"
  },
