@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04 06:28 KST",
+ "generated_at": "2026-12-04 19:46 KST",
  "values": {
   "prices": {
    "MU": 761.1,
-   "kospi": 5518.27,
-   "kospi200": 857.73
+   "kospi": 5241.55,
+   "kospi200": 812.65
   },
   "ndx_closes": [
    26726.39,
@@ -60,14 +60,14 @@
    7401.26,
    7405.98
   ],
-  "vix": 18.42,
+  "vix": 18.46,
   "vix_prev": 18.38,
   "us10y": 5.08,
-  "dxy": 105.06,
+  "dxy": 105.04,
   "cnn_fg": {
-   "now": 32,
-   "prev": 32,
-   "week": 21
+   "now": 47,
+   "prev": 47,
+   "week": 30
   },
   "putcall": "탐욕",
   "cape": 39.4,
@@ -76,11 +76,11 @@
    "target": "3.75~4.00",
    "effr": 3.89,
    "next_fomc": "2026-12-09",
-   "implied_bp": 29
+   "implied_bp": 30
   },
-  "kospi_prev": 5348.86,
-  "kospi_change_pct": 3.17,
-  "foreign_net_buy": 6572.0,
+  "kospi_prev": 5518.27,
+  "kospi_change_pct": -5.01,
+  "foreign_net_buy": -10006.0,
   "credit_trn": 25.88,
   "credit_trn_prev": 25.94,
   "forced_liq_eok": 137
@@ -92,16 +92,16 @@
   "us10y": "2026-12-03",
   "dxy": "2026-12-03",
   "prices.MU": "2026-12-03",
-  "cnn_fg": "2026-12-03",
-  "putcall": "2026-12-03",
+  "cnn_fg": "2026-12-04",
+  "putcall": "2026-12-04",
   "cape": "2026-11",
   "fwd_pe": "2026-11-20",
   "fed": "2026-12-02",
-  "prices.kospi": "2026-12-03",
-  "kospi_prev": "2026-12-03",
-  "kospi_change_pct": "2026-12-03",
-  "foreign_net_buy": "2026-12-03",
-  "prices.kospi200": "2026-12-03",
+  "prices.kospi": "2026-12-04",
+  "kospi_prev": "2026-12-04",
+  "kospi_change_pct": "2026-12-04",
+  "foreign_net_buy": "2026-12-04",
+  "prices.kospi200": "2026-12-04",
   "credit_trn": "2026-11-24",
   "forced_liq_eok": "2026-11-24"
  },
