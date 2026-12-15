@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 00:36 KST",
+ "generated_at": "2026-12-16 00:59 KST",
  "values": {
   "prices": {
    "MU": 739.65,
@@ -76,7 +76,7 @@
    "target": "4.00~4.25",
    "effr": 4.14,
    "next_fomc": "2027-01-26",
-   "implied_bp": 21
+   "implied_bp": 22
   },
   "kospi_prev": 5131.24,
   "kospi_change_pct": -2.36,
