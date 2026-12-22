@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 11:49 KST",
+ "generated_at": "2026-12-22 12:16 KST",
  "values": {
   "prices": {
    "MU": 800.0,
@@ -63,7 +63,7 @@
   "vix": 17.0,
   "vix_prev": 17.39,
   "us10y": 5.01,
-  "dxy": 106.26,
+  "dxy": 106.28,
   "cnn_fg": {
    "now": 39,
    "prev": 39,
