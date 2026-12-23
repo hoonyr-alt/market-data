@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-22 12:16 KST",
+ "generated_at": "2026-12-23 10:37 KST",
  "values": {
   "prices": {
    "MU": 800.0,
-   "kospi": 5290.34,
-   "kospi200": 813.95
+   "kospi": 5173.41,
+   "kospi200": 792.02
   },
   "ndx_closes": [
-   25728.48,
    26252.68,
    27406.29,
    27826.76,
-   27897.92
+   27897.92,
+   27528.26
   ],
   "spx_closes": [
-   7690.73,
    7712.57,
    7757.17,
    7663.43,
@@ -58,16 +57,17 @@
    6974.08,
    7196.6,
    7301.33,
-   7349.16
+   7349.16,
+   7318.07
   ],
-  "vix": 17.0,
-  "vix_prev": 17.39,
+  "vix": 17.35,
+  "vix_prev": 17.0,
   "us10y": 5.01,
-  "dxy": 106.28,
+  "dxy": 106.16,
   "cnn_fg": {
-   "now": 39,
-   "prev": 39,
-   "week": 26
+   "now": 40,
+   "prev": 40,
+   "week": 24
   },
   "putcall": "공포",
   "cape": 38.3,
@@ -78,30 +78,30 @@
    "next_fomc": "2027-01-26",
    "implied_bp": 21
   },
-  "kospi_prev": 5150.48,
-  "kospi_change_pct": 2.72,
-  "foreign_net_buy": -4757.0,
+  "kospi_prev": 5290.34,
+  "kospi_change_pct": -2.21,
+  "foreign_net_buy": -11294.0,
   "credit_trn": 25.88,
   "credit_trn_prev": 25.94,
   "forced_liq_eok": 137
  },
  "asof": {
-  "ndx_closes": "2026-12-21",
-  "spx_closes": "2026-12-21",
-  "vix": "2026-12-21",
-  "us10y": "2026-12-21",
-  "dxy": "2026-12-21",
+  "ndx_closes": "2026-12-22",
+  "spx_closes": "2026-12-22",
+  "vix": "2026-12-22",
+  "us10y": "2026-12-22",
+  "dxy": "2026-12-22",
   "prices.MU": "2026-12-21",
-  "cnn_fg": "2026-12-21",
-  "putcall": "2026-12-21",
+  "cnn_fg": "2026-12-22",
+  "putcall": "2026-12-22",
   "cape": "2026-12",
   "fwd_pe": "2026-12-18",
-  "fed": "2026-12-18",
-  "prices.kospi": "2026-12-21",
-  "kospi_prev": "2026-12-21",
-  "kospi_change_pct": "2026-12-21",
-  "foreign_net_buy": "2026-12-21",
-  "prices.kospi200": "2026-12-21",
+  "fed": "2026-12-21",
+  "prices.kospi": "2026-12-22",
+  "kospi_prev": "2026-12-22",
+  "kospi_change_pct": "2026-12-22",
+  "foreign_net_buy": "2026-12-22",
+  "prices.kospi200": "2026-12-22",
   "credit_trn": "2026-11-24",
   "forced_liq_eok": "2026-11-24"
  },
