@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-24 11:27 KST",
+ "generated_at": "2026-12-25 10:37 KST",
  "values": {
   "prices": {
-   "MU": 773.92,
-   "kospi": 5223.44,
-   "kospi200": 798.56
+   "MU": 771.03,
+   "kospi": 5246.43,
+   "kospi200": 803.61
   },
   "ndx_closes": [
-   27406.29,
    27826.76,
    27897.92,
    27528.26,
-   27865.04
+   27865.04,
+   28003.51
   ],
   "spx_closes": [
-   7757.17,
    7663.43,
    7623.68,
    7676.77,
@@ -58,16 +57,17 @@
    7301.33,
    7349.16,
    7318.07,
-   7378.44
+   7378.44,
+   7430.93
   ],
-  "vix": 15.68,
-  "vix_prev": 17.35,
+  "vix": 14.82,
+  "vix_prev": 15.68,
   "us10y": 5.03,
-  "dxy": 106.19,
+  "dxy": 106.06,
   "cnn_fg": {
-   "now": 44,
-   "prev": 44,
-   "week": 28
+   "now": 49,
+   "prev": 49,
+   "week": 37
   },
   "putcall": "탐욕",
   "cape": 38.3,
@@ -78,30 +78,30 @@
    "next_fomc": "2027-01-26",
    "implied_bp": 22
   },
-  "kospi_prev": 5173.41,
-  "kospi_change_pct": 0.97,
-  "foreign_net_buy": 206.0,
+  "kospi_prev": 5223.44,
+  "kospi_change_pct": 0.44,
+  "foreign_net_buy": -3987.0,
   "credit_trn": 25.88,
   "credit_trn_prev": 25.94,
   "forced_liq_eok": 137
  },
  "asof": {
-  "ndx_closes": "2026-12-23",
-  "spx_closes": "2026-12-23",
-  "vix": "2026-12-23",
-  "us10y": "2026-12-23",
-  "dxy": "2026-12-23",
-  "prices.MU": "2026-12-22",
-  "cnn_fg": "2026-12-23",
-  "putcall": "2026-12-23",
+  "ndx_closes": "2026-12-24",
+  "spx_closes": "2026-12-24",
+  "vix": "2026-12-24",
+  "us10y": "2026-12-24",
+  "dxy": "2026-12-24",
+  "prices.MU": "2026-12-23",
+  "cnn_fg": "2026-12-24",
+  "putcall": "2026-12-24",
   "cape": "2026-12",
   "fwd_pe": "2026-12-18",
-  "fed": "2026-12-22",
-  "prices.kospi": "2026-12-23",
-  "kospi_prev": "2026-12-23",
-  "kospi_change_pct": "2026-12-23",
-  "foreign_net_buy": "2026-12-23",
-  "prices.kospi200": "2026-12-23",
+  "fed": "2026-12-23",
+  "prices.kospi": "2026-12-24",
+  "kospi_prev": "2026-12-24",
+  "kospi_change_pct": "2026-12-24",
+  "foreign_net_buy": "2026-12-24",
+  "prices.kospi200": "2026-12-24",
   "credit_trn": "2026-11-24",
   "forced_liq_eok": "2026-11-24"
  },
