@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25 11:26 KST",
+ "generated_at": "2026-12-26 10:31 KST",
  "values": {
   "prices": {
-   "MU": 771.03,
+   "MU": 760.19,
    "kospi": 5246.43,
    "kospi200": 803.61
   },
@@ -65,11 +65,11 @@
   "us10y": 5.03,
   "dxy": 106.06,
   "cnn_fg": {
-   "now": 49,
+   "now": 54,
    "prev": 49,
    "week": 37
   },
-  "putcall": "탐욕",
+  "putcall": "극단적 탐욕",
   "cape": 38.3,
   "fwd_pe": 16.9,
   "fed": {
@@ -81,9 +81,9 @@
   "kospi_prev": 5223.44,
   "kospi_change_pct": 0.44,
   "foreign_net_buy": -3987.0,
-  "credit_trn": 25.88,
+  "credit_trn": 26.04,
   "credit_trn_prev": 25.94,
-  "forced_liq_eok": 137
+  "forced_liq_eok": 35
  },
  "asof": {
   "ndx_closes": "2026-12-24",
@@ -91,9 +91,9 @@
   "vix": "2026-12-24",
   "us10y": "2026-12-24",
   "dxy": "2026-12-24",
-  "prices.MU": "2026-12-23",
-  "cnn_fg": "2026-12-24",
-  "putcall": "2026-12-24",
+  "prices.MU": "2026-12-24",
+  "cnn_fg": "2026-12-25",
+  "putcall": "2026-12-25",
   "cape": "2026-12",
   "fwd_pe": "2026-12-18",
   "fed": "2026-12-23",
@@ -102,8 +102,8 @@
   "kospi_change_pct": "2026-12-24",
   "foreign_net_buy": "2026-12-24",
   "prices.kospi200": "2026-12-24",
-  "credit_trn": "2026-11-24",
-  "forced_liq_eok": "2026-11-24"
+  "credit_trn": "2026-12-23",
+  "forced_liq_eok": "2026-12-23"
  },
  "source": {
   "ndx_closes": "yahoo1",
@@ -118,11 +118,8 @@
   "fwd_pe": "factset_pdf",
   "fed": "newyorkfed+federalreserve",
   "kospi": "naver",
-  "credit_trn": "이전 실행",
-  "forced_liq_eok": "이전 실행"
+  "credit_trn": "kofia",
+  "forced_liq_eok": "kofia"
  },
- "failed": [
-  "credit_trn (kofia: JSONDecodeError)",
-  "forced_liq_eok (kofia: JSONDecodeError)"
- ]
+ "failed": []
 }
