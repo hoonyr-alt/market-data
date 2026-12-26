@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 10:31 KST",
+ "generated_at": "2026-12-26 11:14 KST",
  "values": {
   "prices": {
    "MU": 760.19,
@@ -118,8 +118,11 @@
   "fwd_pe": "factset_pdf",
   "fed": "newyorkfed+federalreserve",
   "kospi": "naver",
-  "credit_trn": "kofia",
-  "forced_liq_eok": "kofia"
+  "credit_trn": "이전 실행",
+  "forced_liq_eok": "이전 실행"
  },
- "failed": []
+ "failed": [
+  "credit_trn (kofia: JSONDecodeError)",
+  "forced_liq_eok (kofia: JSONDecodeError)"
+ ]
 }
