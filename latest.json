@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30 11:05 KST",
+ "generated_at": "2026-12-30 11:37 KST",
  "values": {
   "prices": {
-   "MU": 746.26,
+   "MU": 712.35,
    "kospi": 5238.44,
    "kospi200": 800.17
   },
@@ -63,7 +63,7 @@
   "vix": 15.55,
   "vix_prev": 15.43,
   "us10y": 5.06,
-  "dxy": 106.78,
+  "dxy": 106.77,
   "cnn_fg": {
    "now": 52,
    "prev": 52,
@@ -91,7 +91,7 @@
   "vix": "2026-12-29",
   "us10y": "2026-12-29",
   "dxy": "2026-12-29",
-  "prices.MU": "2026-12-28",
+  "prices.MU": "2026-12-29",
   "cnn_fg": "2026-12-29",
   "putcall": "2026-12-29",
   "cape": "2026-12",
@@ -118,10 +118,11 @@
   "fwd_pe": "factset_pdf",
   "fed": "newyorkfed+federalreserve",
   "kospi": "naver",
-  "forced_liq_eok": "kofia",
+  "forced_liq_eok": "이전 실행",
   "credit_trn": "이전 실행"
  },
  "failed": [
-  "credit_trn (kofia: URLError)"
+  "credit_trn (kofia: URLError)",
+  "forced_liq_eok (kofia: URLError)"
  ]
 }
