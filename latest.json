@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-30 11:37 KST",
+ "generated_at": "2026-12-31 10:51 KST",
  "values": {
   "prices": {
    "MU": 712.35,
-   "kospi": 5238.44,
-   "kospi200": 800.17
+   "kospi": 5177.8,
+   "kospi200": 786.79
   },
   "ndx_closes": [
-   27528.26,
    27865.04,
    28003.51,
    27924.63,
-   27755.77
+   27755.77,
+   27555.18
   ],
   "spx_closes": [
-   7676.77,
    7722.6,
    7743.98,
    7720.39,
@@ -58,16 +57,17 @@
    7378.44,
    7430.93,
    7418.97,
-   7393.4
+   7393.4,
+   7331.44
   ],
-  "vix": 15.55,
-  "vix_prev": 15.43,
+  "vix": 16.82,
+  "vix_prev": 15.55,
   "us10y": 5.06,
-  "dxy": 106.77,
+  "dxy": 106.98,
   "cnn_fg": {
-   "now": 52,
-   "prev": 52,
-   "week": 49
+   "now": 49,
+   "prev": 49,
+   "week": 52
   },
   "putcall": "극단적 탐욕",
   "cape": 38.3,
@@ -78,30 +78,30 @@
    "next_fomc": "2027-01-26",
    "implied_bp": 21
   },
-  "kospi_prev": 5139.09,
-  "kospi_change_pct": 1.93,
-  "foreign_net_buy": -4162.0,
+  "kospi_prev": 5238.44,
+  "kospi_change_pct": -1.16,
+  "foreign_net_buy": -2408.0,
   "forced_liq_eok": 144,
   "credit_trn": 26.04,
   "credit_trn_prev": 25.94
  },
  "asof": {
-  "ndx_closes": "2026-12-29",
-  "spx_closes": "2026-12-29",
-  "vix": "2026-12-29",
-  "us10y": "2026-12-29",
-  "dxy": "2026-12-29",
+  "ndx_closes": "2026-12-30",
+  "spx_closes": "2026-12-30",
+  "vix": "2026-12-30",
+  "us10y": "2026-12-30",
+  "dxy": "2026-12-30",
   "prices.MU": "2026-12-29",
-  "cnn_fg": "2026-12-29",
-  "putcall": "2026-12-29",
+  "cnn_fg": "2026-12-30",
+  "putcall": "2026-12-30",
   "cape": "2026-12",
   "fwd_pe": "2026-12-18",
-  "fed": "2026-12-28",
-  "prices.kospi": "2026-12-29",
-  "kospi_prev": "2026-12-29",
-  "kospi_change_pct": "2026-12-29",
-  "foreign_net_buy": "2026-12-29",
-  "prices.kospi200": "2026-12-29",
+  "fed": "2026-12-29",
+  "prices.kospi": "2026-12-30",
+  "kospi_prev": "2026-12-30",
+  "kospi_change_pct": "2026-12-30",
+  "foreign_net_buy": "2026-12-30",
+  "prices.kospi200": "2026-12-30",
   "forced_liq_eok": "2026-12-28",
   "credit_trn": "2026-12-23"
  },
