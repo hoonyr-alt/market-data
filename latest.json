@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-31 11:30 KST",
+ "generated_at": "2027-01-01 11:00 KST",
  "values": {
   "prices": {
-   "MU": 712.35,
+   "MU": 698.22,
    "kospi": 5177.8,
    "kospi200": 786.79
   },
   "ndx_closes": [
-   27865.04,
    28003.51,
    27924.63,
    27755.77,
-   27555.18
+   27555.18,
+   27264.36
   ],
   "spx_closes": [
-   7722.6,
    7743.98,
    7720.39,
    7580.07,
@@ -58,25 +57,26 @@
    7430.93,
    7418.97,
    7393.4,
-   7331.44
+   7331.44,
+   7265.61
   ],
-  "vix": 16.82,
-  "vix_prev": 15.55,
-  "us10y": 5.06,
-  "dxy": 107.05,
+  "vix": 17.69,
+  "vix_prev": 16.82,
+  "us10y": 5.2,
+  "dxy": 107.45,
   "cnn_fg": {
-   "now": 49,
-   "prev": 49,
+   "now": 44,
+   "prev": 44,
    "week": 52
   },
-  "putcall": "극단적 탐욕",
+  "putcall": "탐욕",
   "cape": 38.3,
   "fwd_pe": 16.9,
   "fed": {
    "target": "4.00~4.25",
    "effr": 4.14,
    "next_fomc": "2027-01-26",
-   "implied_bp": 21
+   "implied_bp": 22
   },
   "kospi_prev": 5238.44,
   "kospi_change_pct": -1.16,
@@ -86,17 +86,17 @@
   "forced_liq_eok": 99
  },
  "asof": {
-  "ndx_closes": "2026-12-30",
-  "spx_closes": "2026-12-30",
-  "vix": "2026-12-30",
-  "us10y": "2026-12-30",
-  "dxy": "2026-12-30",
-  "prices.MU": "2026-12-29",
-  "cnn_fg": "2026-12-30",
-  "putcall": "2026-12-30",
+  "ndx_closes": "2026-12-31",
+  "spx_closes": "2026-12-31",
+  "vix": "2026-12-31",
+  "us10y": "2026-12-31",
+  "dxy": "2026-12-31",
+  "prices.MU": "2026-12-30",
+  "cnn_fg": "2026-12-31",
+  "putcall": "2026-12-31",
   "cape": "2026-12",
   "fwd_pe": "2026-12-18",
-  "fed": "2026-12-29",
+  "fed": "2026-12-30",
   "prices.kospi": "2026-12-30",
   "kospi_prev": "2026-12-30",
   "kospi_change_pct": "2026-12-30",
@@ -118,8 +118,11 @@
   "fwd_pe": "factset_pdf",
   "fed": "newyorkfed+federalreserve",
   "kospi": "naver",
-  "credit_trn": "kofia",
-  "forced_liq_eok": "kofia"
+  "credit_trn": "이전 실행",
+  "forced_liq_eok": "이전 실행"
  },
- "failed": []
+ "failed": [
+  "credit_trn (kofia: URLError)",
+  "forced_liq_eok (kofia: URLError)"
+ ]
 }
