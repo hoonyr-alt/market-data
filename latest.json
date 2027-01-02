@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 11:09 KST",
+ "generated_at": "2027-01-02 11:38 KST",
  "values": {
   "prices": {
    "MU": 680.03,
@@ -81,9 +81,9 @@
   "kospi_prev": 5238.44,
   "kospi_change_pct": -1.16,
   "foreign_net_buy": -2408.0,
-  "credit_trn": 26.29,
+  "credit_trn": 26.35,
   "credit_trn_prev": 26.29,
-  "forced_liq_eok": 99
+  "forced_liq_eok": 60
  },
  "asof": {
   "ndx_closes": "2026-12-31",
@@ -102,8 +102,8 @@
   "kospi_change_pct": "2026-12-30",
   "foreign_net_buy": "2026-12-30",
   "prices.kospi200": "2026-12-30",
-  "credit_trn": "2026-12-29",
-  "forced_liq_eok": "2026-12-29"
+  "credit_trn": "2026-12-30",
+  "forced_liq_eok": "2026-12-30"
  },
  "source": {
   "ndx_closes": "yahoo1",
@@ -118,11 +118,8 @@
   "fwd_pe": "factset_pdf",
   "fed": "newyorkfed+federalreserve",
   "kospi": "naver",
-  "credit_trn": "이전 실행",
-  "forced_liq_eok": "이전 실행"
+  "credit_trn": "kofia",
+  "forced_liq_eok": "kofia"
  },
- "failed": [
-  "credit_trn (kofia: JSONDecodeError)",
-  "forced_liq_eok (kofia: JSONDecodeError)"
- ]
+ "failed": []
 }
